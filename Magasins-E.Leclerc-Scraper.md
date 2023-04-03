@@ -8,8 +8,8 @@ The project is aimed at creating a dashboard in Google Data Studio that reconcil
 # Installation
 To use this project, you'll need to install the following packages:
 
-**'pandas':** A data manipulation library used for reading, cleaning, and merging CSV files.
-**'selenium':** A web testing library used for scraping web pages.
+* **'pandas':** A data manipulation library used for reading, cleaning, and merging CSV files.
+* **'selenium':** A web testing library used for scraping web pages.
 To install these packages, you can use pip:
 
 `pip install pandas selenium`
