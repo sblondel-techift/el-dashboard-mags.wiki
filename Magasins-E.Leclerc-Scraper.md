@@ -1,9 +1,9 @@
 # Project Overview
 The project is aimed at creating a dashboard in Google Data Studio that reconciles a customer file with the categorization of a set of stores. The project uses three separate codes, each serving a different purpose:
 
-**Code 1:** Scrapes the addresses of stores listed on a set of web pages obtained from Google Analytics 4 and generates a CSV file.
-**Code 2:** Cleans up the client file and generates a CSV file.
-**Code 3:** Merges the two CSV files using the 'store name' field as a join key.
+* **Code 1:** Scrapes the addresses of stores listed on a set of web pages obtained from Google Analytics 4 and generates a CSV file.
+* **Code 2:** Cleans up the client file and generates a CSV file.
+* **Code 3:** Merges the two CSV files using the 'store name' field as a join key.
 
 # Installation
 To use this project, you'll need to install the following packages:
