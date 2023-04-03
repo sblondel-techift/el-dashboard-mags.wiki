@@ -1,22 +1,29 @@
-# Introduction
-This repository contains a Python script that scrapes the addresses of E.Leclerc stores from their website. The script uses Selenium to navigate to each store's webpage and extract the address information. The addresses are then saved to a CSV file for further analysis.
+# Project Overview
+The project is aimed at creating a dashboard in Google Data Studio that reconciles a customer file with the categorization of a set of stores. The project uses three separate codes, each serving a different purpose:
+
+**Code 1:** Scrapes the addresses of stores listed on a set of web pages obtained from Google Analytics 4 and generates a CSV file.
+**Code 2:** Cleans up the client file and generates a CSV file.
+**Code 3:** Merges the two CSV files using the 'store name' field as a join key.
 
 # Installation
-To use this script, you'll need to have Python 3 and the following Python libraries installed:
+To use this project, you'll need to install the following packages:
 
-* pandas
-* selenium
-You'll also need to download the [ChromeDriver](https://chromedriver.chromium.org/downloads) executable and place it in the same directory as the script.
+**'pandas':** A data manipulation library used for reading, cleaning, and merging CSV files.
+**'selenium':** A web testing library used for scraping web pages.
+To install these packages, you can use pip:
+
+`pip install pandas selenium`
+
+You'll also need to have Google Chrome installed, as Selenium uses ChromeDriver to interact with web pages.
 
 # Usage
-To run the script, open a terminal or command prompt and navigate to the directory containing the script. Then run the following command:
-`python magasinelseleniumv4.py`
-The script will read in a CSV file containing the URLs of E.Leclerc store pages and scrape the address information from each page. The addresses will be saved to a CSV file named "adresses_magasins.csv".
+To use this project, follow these steps:
 
-By default, the script will scrape all of the URLs in the CSV file. You can modify the script to scrape a specific number of URLs by changing the value of the num_urls variable.
-
-# Contributing
-If you have suggestions for how to improve this script, or if you've found a bug, please open an issue or pull request in this repository.
+1. Clone the repository to your local machine.
+1. Install the required packages (see Installation section).
+1. Run each code segment in order (Code 1, Code 2, Code 3).
+1. Verify that the resulting CSV file contains the expected data.
+1. Import the resulting CSV file into Google Data Studio and use it to create your dashboard.
 
 # License
-This project is licensed under the [MIT License](https://opensource.org/licenses/MIT).
+This project is licensed under the MIT License. Feel free to use, modify, and distribute the code as you see fit. However, please note that the project comes with no warranty or guarantee of any kind. Use at your own risk.
